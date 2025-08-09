@@ -1,0 +1,38 @@
+{"data": [
+  {
+    "text": "What is the capital of France?",
+    "choices": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": 2
+  },
+  {
+    "text": "Which planet is known as the Red Planet?",
+    "choices": ["Earth", "Mars", "Jupiter", "Venus"],
+    "answer": 1
+  },
+  {
+    "text": "Who wrote the play 'Romeo and Juliet'?",
+    "choices": [
+      "William Shakespeare",
+      "Leo Tolstoy",
+      "Mark Twain",
+      "Jane Austen"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "What is the largest mammal in the world?",
+    "choices": ["African Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+    "answer": 1
+  },
+  {
+    "text": "In computing, what does 'HTML' stand for?",
+    "choices": [
+      "Hyperlinks and Text Markup Language",
+      "Hyper Text Markup Language",
+      "Home Tool Markup Language",
+      "Hyper Text Makeup Language"
+    ],
+    "answer": 1
+  }
+]
+}
